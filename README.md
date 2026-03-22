@@ -19,10 +19,12 @@ We do not directly collect any device identifiers, hardware information, IP addr
 We do not track, log, or monitor how you use the app. No usage statistics, session durations, feature interactions, or behavioral data is collected by us.
 
 ## 3. How We Use Your Information
-Your study data and focus statistics are used exclusively on your local device to provide the core timer and educational tracking functionalities. We do not use any of your information for profiling, marketing, or any purpose other than providing these core features.
+Your study data and focus statistics are used exclusively on your local device to provide the core timer and educational tracking functionalities. We do not use any of your directly entered notes/information for profiling.
 
-## 4. Third-Party Services
-FocusLab does not actively integrate any third-party external tracking APIs or telemetry. The application is distributed via standard distribution channels (Google Play Store, Apple App Store), which may collect generic app distribution metrics governed by their respective privacy policies. 
+## 4. Third-Party Services & Advertising
+FocusLab is a free tool supported by non-personalized advertising. We use Google AdMob to display ads within the app. AdMob may collect and use generic data such as device identifiers, IP address, and technical network usage data to serve basic ads. We strictly request **non-personalized ads only** to maximize your data privacy. For more detailed information on what infrastructure data Google processes, please carefully review [Google's Privacy Policy](https://policies.google.com/privacy).
+
+Furthermore, the application is distributed via standard distribution channels (Google Play Store, Apple App Store), which may collect generic app distribution metrics natively governed by their respective privacy policies. 
 
 ## 5. Data Storage & Security
 All user-generated data (notes, flashcards, timer statistics) is stored exclusively locally on your device in the app's private sandboxed storage, which is not accessible to other apps. No user data is transmitted to any server operated by Karwa Labs. We do not operate any backend servers, databases, or cloud infrastructure.
