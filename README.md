@@ -1,52 +1,47 @@
 # Privacy Policy
 Last updated: March 2026
 
-## Overview
-FocusLab ("we", "our", or "the app") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application.
+## 1. Introduction
+FocusLab ("we", "our", or "the app") is a mobile application developed by Karwa Labs that helps you study using timers, flashcards, notes, and an interactive focus ecosystem. We are committed to protecting your privacy and being transparent about how we handle your information. This Privacy Policy explains what data we collect, how we use it, and your rights regarding your personal information.
 
-## Data Collection
-FocusLab stores all your study data, text notes, flashcards, grades, and preferences locally on your device. We do not collect, transmit, or store any personal information on external servers. Your study history and statistics remain entirely on your device.
+## 2. Information We Collect
 
-## Local Data Stored
-- **Study History:** timer durations, completed focus sessions
-- **Educational Content:** user-generated notes, textbook files, flashcard decks, grade calculations
-- **App Preferences:** focus subjects, theme changes, sound, notifications
-- **Virtual Items & Statistics:** study streaks, total study hours, corrupted gems, focus gems
+### 2.1 Study & Educational Data
+When you use FocusLab, you may create flashcards, import textbook files, write notes, and log grades. This data is stored entirely locally on your device using private encrypted device storage. We do not transmit, collect, or store this data on any server we operate.
 
-## Advertising
-FocusLab does not feature third-party advertisements or trackers. We do not collect, sell, or trade your data or information to third-party ad networks. 
+### 2.2 App Preferences & Statistics
+Your study timer durations, Focus Gems, subject preferences, and streaks are recorded strictly locally to calculate your progress. No statistics or behavioral data is collected by us.
 
-## Third-Party Services
-FocusLab does not actively integrate third-party tracking services. Standard app distribution involves:
-- Google Play Services / Apple App Store — app distribution
-These generic platform services may have their own privacy policies governing the use of your information based on your native device account.
+### 2.3 Device Information
+We do not directly collect any device identifiers, hardware information, IP addresses, or location data. 
 
-## Data Sharing
-We do not sell, trade, or transfer your personal data to any external servers or third parties under any condition.
+### 2.4 Usage Data
+We do not track, log, or monitor how you use the app. No usage statistics, session durations, feature interactions, or behavioral data is collected by us.
 
-## Data Security
-All user data is stored strictly locally on your personalized device storage layer. No personal data is transmitted across the internet to our servers.
+## 3. How We Use Your Information
+Your study data and focus statistics are used exclusively on your local device to provide the core timer and educational tracking functionalities. We do not use any of your information for profiling, marketing, or any purpose other than providing these core features.
 
-## Data Deletion
-To delete all your data in FocusLab:
-1. Open the FocusLab app
-2. Open Settings (or the system settings for the application)
-3. Either tap any "Clear Profile/Data" settings or entirely uninstall the application from your OS.
-4. Confirm the deletion
-This permanently and immediately deletes all historical data, notes, flashcards, statistics, preferences, and any other locally stored data. Uninstalling the app completely wipes all associated application data.
-Since FocusLab strictly stores and manages all data locally on your device and does not transmit any user data to external servers, no additional server-side privacy deletion request is needed. Deletion is instant and complete globally — no data is retained by us after clearing or uninstalling.
-If you have any questions about data deletion, contact us at [karwalabs@gmail.com](mailto:karwalabs@gmail.com).
+## 4. Third-Party Services
+FocusLab does not actively integrate any third-party external tracking APIs or telemetry. The application is distributed via standard distribution channels (Google Play Store, Apple App Store), which may collect generic app distribution metrics governed by their respective privacy policies. 
 
-## Children's Privacy
-FocusLab does not knowingly collect personal information from children under 13. The app is completely offline and safe for use, intended merely to assist with studying and general productivity.
+## 5. Data Storage & Security
+All user-generated data (notes, flashcards, timer statistics) is stored exclusively locally on your device in the app's private sandboxed storage, which is not accessible to other apps. No user data is transmitted to any server operated by Karwa Labs. We do not operate any backend servers, databases, or cloud infrastructure.
 
-## Your Rights
-Because FocusLab stores all data explicitly offline on your machine, you inherently possess complete rights to:
-- Access your data (visible natively within the app interface)
-- Delete your data (via app reset, cache wipe, or standard device application uninstallation)
+## 6. Data Retention & Deletion
+Your study files and statistics are stored on your device until you choose to delete them. You can delete all stored data at any time by using the data reset options in the app settings, or by completely uninstalling the app from your operating system. When you delete your data, all locally stored information is permanently and irreversibly removed from your device.
 
-## Changes to This Policy
-We may update this Privacy Policy from time to time as features expand. Any changes will be reflected with an updated "Last updated" date at the top of this document.
+## 7. Children's Privacy
+FocusLab is a general productivity tool not specifically directed at children under the age of 13. We do not knowingly collect personal information from children under 13. If you are a parent or guardian and believe your child has provided personal information through the app, please contact us at [karwalabs@gmail.com](mailto:karwalabs@gmail.com) and we will assist you in deleting that information.
 
-## Contact Us
-If you have any questions about this Privacy Policy, please contact us at [karwalabs@gmail.com](mailto:karwalabs@gmail.com)
+## 8. Your Rights
+You have the right to: (a) access all data stored by the app — your notes, times, and preferences are visible natively via the app interface; (b) delete all stored data at any time via the reset options; (c) withdraw consent by uninstalling the app; (d) data portability — since all data is stored exclusively on your device, you maintain full control at all times.
+
+## 9. International Users
+Since all data processing occurs entirely offline locally on your device and there is no external network communication for your core application data, there are no international data transfers performed by Karwa Labs. 
+
+## 10. Changes to This Policy
+We may update this Privacy Policy from time to time. Any changes will be reflected in the "Last updated" date at the top of this policy and will be available within the app. Continued use of the app after changes constitutes acceptance of the updated policy.
+
+## 11. Contact Us
+If you have any questions, concerns, or requests regarding this Privacy Policy or your data, please contact us at:
+[karwalabs@gmail.com](mailto:karwalabs@gmail.com)
