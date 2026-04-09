@@ -1,5 +1,5 @@
 # Privacy Policy
-Last updated: March 2026
+Last updated: April 2026
 
 ## 1. Introduction
 FocusLab ("we", "our", or "the app") is a mobile application developed by Karwa Labs that helps you study using timers, flashcards, notes, and an interactive focus ecosystem. We are committed to protecting your privacy and being transparent about how we handle your information. This Privacy Policy explains what data we collect, how we use it, and your rights regarding your personal information.
@@ -9,13 +9,19 @@ FocusLab ("we", "our", or "the app") is a mobile application developed by Karwa 
 ### 2.1 Study & Educational Data
 When you use FocusLab, you may create flashcards, import textbook files, write notes, and log grades. This data is stored entirely locally on your device using private encrypted device storage. We do not transmit, collect, or store this data on any server we operate.
 
-### 2.2 App Preferences & Statistics
+### 2.2 Optional Profile Information
+You may optionally provide a display name and select an avatar emoji for your in-app profile. This information is stored exclusively on your device using private local storage and is never transmitted to any server, shared with third parties, or accessible by Karwa Labs. Providing this information is entirely voluntary and the app is fully functional without it.
+
+### 2.3 App Preferences & Statistics
 Your study timer durations, Focus Gems, subject preferences, and streaks are recorded strictly locally to calculate your progress. No statistics or behavioral data is collected by us.
 
-### 2.3 Device Information
+### 2.4 Local Notifications
+The app may send local device notifications — for example, to alert you when a study session ends. These notifications are scheduled entirely on your device and do not involve any external server communication or data transmission. You may disable notifications at any time via your device's system settings.
+
+### 2.5 Device Information
 We do not directly collect any device identifiers, hardware information, IP addresses, or location data. 
 
-### 2.4 Usage Data
+### 2.6 Usage Data
 We do not track, log, or monitor how you use the app. No usage statistics, session durations, feature interactions, or behavioral data is collected by us.
 
 ## 3. How We Use Your Information
